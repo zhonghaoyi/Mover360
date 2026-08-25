@@ -22,7 +22,7 @@ Set `WANDB_MODE=offline` to run without a Weights & Biases account.
 ## Checkpoints
 
 - `checkpoints/faed.ckpt` — panorama autoencoder used by the FAED evaluation metric (included in this repo).
-- The trained Mover360 checkpoint will be released separately; place it anywhere and pass its path via `--ckpt` (used by `predict.sh` and `interactive.py`).
+- The trained Mover360 checkpoint will be released separately (coming sooon); place it anywhere and pass its path via `--ckpt` (used by `predict.sh` and `interactive.py`).
 - The Flux2-Klein-4B base model and the DA² depth model are downloaded automatically from the Hugging Face Hub on first run; run `huggingface-cli login` first if the base model requires accepting its license.
 
 ## Data
